@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Courgette&family=Exo+2:ital,wght@0,100..900;1,100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Pacifico&family=Satisfy&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --nav-bg-color: rgb(13, 65, 90);
+    --bd-bg-color: rgb(13, 134, 189);
+    --bs-text-col: aliceblue;
+    --blue: rgb(4, 88, 133);
+    --border: 1px solid rgb(246, 241, 241);
+    --white: white;
+    --hover_bg: rgba(3, 47, 68, 0.466);
+    --blue: rgb(4, 88, 133);
+    --boxShadow: 0px 15px 12px rgba(8, 1, 49, 0.516);
+    --imageBoxShadow: 8px 8px 3px rgba(8, 1, 49, 0.516)
+}
+
+/* Body Start*/
+body {
+    background-image: linear-gradient(to bottom, rgb(13, 65, 90), rgb(99, 166, 203), rgb(13, 65, 90)) !important;
+}
+
+/* Body End */
+
+/* Nav Start */
+.navbar {
+    background-image: linear-gradient(to bottom, var(--blue), var(--blue), rgb(101, 148, 175));
+}
+
+.nav-item ul {
+    background-color: var(--bd-bg-color);
+    border: var(--border);
+}
+
+.nav-item a {
+    font-size: large;
+    font-family: serif;
+    color: white;
+    cursor: pointer;
+    position: relative;
+}
+
+/* log in box */
+
+.dropdown-divider {
+    border: var(--border);
+}
+
+.kfc-logo {
+    width: 50px;
+    margin: 0px 20px;
+}
+
+.navbar-brand {
+    font-family: serif;
+    letter-spacing: 1px;
+}
+
+.d-flex button {
+    background-color: rgb(4, 86, 134);
+    width: 200px;
+    border: var(--border);
+}
+
+@media screen and (min-width: 992px) {
+    .nav-item a::before {
+        content: '';
+        position: absolute;
+        /* width: 80%; */
+        width: 0;
+        /* to hide the content*/
+        height: 2px;
+        top: 33px;
+    }
+
+    .nav-item a:hover::before {
+        background-color: rgb(255, 255, 255);
+        width: 80%;
+        transition: 0.5s;
+    }
+
+}
+
+/* Nav End */
+
+/* Main Part 1 Start */
+.main-1 {
+    font-family: Courgette;
+    background-image: linear-gradient(to right, rgb(71, 87, 126), rgb(6, 30, 91), rgb(8, 70, 227), rgb(71, 87, 126));
+}
+
+/* Main Part 1 End */
+
+/* Main Part 2 Start */
+.carousel {
+    margin: 40px 120px;
+}
+
+/* Main Part 2 End */
+
+/* main 3 start */
+.main-3 {
+    margin: 0px 300px;
+    font-family: Courgette;
+}
+
+/* Log In Start */
+.log-in-form {
+    border: 2px solid white;
+    margin: 200px 400px;
+    padding: 50px;
+}
+/* Log In End */
